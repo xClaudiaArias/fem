@@ -9,3 +9,17 @@
 --Default-font-size: 15px;
 --Default-font: "League Spartan", sans-serif;
 }
+
+h1,
+#ratings div span {
+    color: var(--Very-Dark-Magenta);
+}
+
+.reviewer-container {
+    background-color: var(--Very-Dark-Magenta);
+    color: white;
+}
+
+#ratings div {
+    background-color: var(--Light-Grayish-Magenta);
+}
