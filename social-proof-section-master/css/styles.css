@@ -11,7 +11,7 @@
 }
 
 h1,
-#ratings div span {
+#ratings div {
     color: var(--Very-Dark-Magenta);
 }
 
@@ -22,4 +22,12 @@ h1,
 
 #ratings div {
     background-color: var(--Light-Grayish-Magenta);
+}
+
+.reviewer-tag {
+    color: var(--Soft-Pink);
+}
+
+#h-tag {
+    color: var(--Dark-Grayish-Magenta);
 }
