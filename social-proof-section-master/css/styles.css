@@ -21,13 +21,13 @@ body {
 }
 
 main {
-    width: 90%;
+    width: 80%;
 }
 
 #top {
     display: flex;
-    border: 2px solid red;
     height: 300px;
+    padding: 20px 0;
 }
 
 h1 {
@@ -45,6 +45,43 @@ h1,
     color: var(--Very-Dark-Magenta);
 }
 
+#callout {
+    width: 50%;
+}
+
+#ratings {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    flex: 1;
+}
+
+#ratings div {
+    padding: 20px 40px;
+    width: 60%;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    font-weight: 700;
+    border-radius: 10px;
+}
+
+#ratings div:nth-child(2) {
+    /* border: 1px solid green; */
+    align-self: center;
+}
+
+#ratings div:nth-child(3) {
+    /* border: 1px solid purple; */
+    align-self: flex-end;
+}
+
+#ratings div .stars {
+    display: flex;
+    gap: 8px;
+}
 
 
 .reviewer-container {
