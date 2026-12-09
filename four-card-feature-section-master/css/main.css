@@ -56,4 +56,6 @@ body {
 
 .card {
     background-color: var(--White);
+    width: 340px;
+    border-radius: 10px;
 }
