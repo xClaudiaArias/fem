@@ -28,6 +28,7 @@ body {
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    background-color: var(--Grey-400);
 }
 
 #top {
@@ -51,4 +52,8 @@ body {
 
 #cards {
     display: flex;
+}
+
+.card {
+    background-color: var(--White);
 }
