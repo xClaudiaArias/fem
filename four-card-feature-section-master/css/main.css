@@ -1,0 +1,61 @@
+:root {
+    --Red: hsl(0, 78%, 62%);
+    --Cyan: hsl(180, 62%, 55%);
+    --Orange: hsl(34, 97%, 64%);
+    --Blue: hsl(212, 86%, 64%);
+    
+    --Grey-500: hsl(234, 12%, 34%);
+    --Grey-400: hsl(212, 6%, 44%);
+    --White: hsl(0, 0%, 100%);
+
+    --Font-size: 15px;
+
+    
+    --Family: "Poppins", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 1px solid red;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: var(--Grey-400);
+}
+
+#top {
+    text-align: center;
+    padding: 20px 0 40px;
+}
+
+#top h1 {
+    font-weight: 200;
+}
+
+#top h2 {
+    font-weight: 600;
+    font-size: 32px;
+}
+
+#top p {
+    font-weight: 400;
+    padding: 20px;
+}
+
+#cards {
+    display: flex;
+}
+
+.card {
+    background-color: var(--White);
+    width: 340px;
+    border-radius: 10px;
+}
