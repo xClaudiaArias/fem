@@ -13,3 +13,19 @@
     
     --Family: "Poppins", sans-serif;
 }
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#top {
+    text-align: center;
+}
+
+#cards {
+    display: flex;
+}
