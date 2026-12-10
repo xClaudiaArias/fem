@@ -18,7 +18,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    border: 1px solid red;
 }
 
 body {
@@ -28,7 +27,7 @@ body {
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    background-color: var(--Grey-400);
+    background-color: hsl(212, 86%, 64%, .1);
 }
 
 #top {
@@ -52,10 +51,50 @@ body {
 
 #cards {
     display: flex;
+    gap: 30px;
+    align-items: center;
 }
+
 
 .card {
     background-color: var(--White);
     width: 340px;
     border-radius: 10px;
+    border: none;
+    border-top: 4px solid;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    color: var(--Grey-500);
+    box-shadow: 1px 4px 10px hsl(212, 86%, 64%, .25);
+}
+
+#left .card {
+    border-color: var(--Cyan);
+}
+
+#middle {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+#middle .card:nth-child(1) {
+    border-color: var(--Red);
+}
+
+#middle .card:nth-child(2) {
+    border-color: var(--Orange);
+}
+
+#right .card {
+    border-color: var(--Blue);
+}
+
+.card svg{
+    align-self: flex-end;
+}
+
+.card p {
+    padding-bottom: 20px;
 }
