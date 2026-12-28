@@ -74,11 +74,34 @@ h2 {
     font-weight: 400;
 }
 
-#ingredients {
-
-}
-
 li::marker {
     color: var(--Brown-800);
     font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; 
+}
+
+tr {
+    border-bottom: none;
+    padding: 10px;
+}
+
+tr:not(:last-child) {
+    border-bottom: 1px solid var(--Stone-150);
+}
+
+td {
+    padding: 10px 20px;
+}
+
+.bolder {
+    font-weight: 700;
+    color: var(--Rose-800);
+}
+
+footer {
+    padding: 50px;
 }
